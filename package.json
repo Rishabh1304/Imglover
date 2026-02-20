@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-easy-crop": "^5.5.3",
+    "react-router-dom": "^7.9.5"
+  }
+}
